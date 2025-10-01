@@ -10,7 +10,7 @@ class ContentRating extends Component {
         dislikes:0,
         handleLike: () => {
             this.setState((prevState) => ({
-                like: prevState.likes +1
+                likes: prevState.likes +1
             }));
         },
         handleDislike: () => {
